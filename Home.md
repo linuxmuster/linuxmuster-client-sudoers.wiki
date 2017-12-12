@@ -77,4 +77,4 @@ Es gibt mittlerweile in Paket ''linuxmuster-client-sudoers'', das die obigen Ein
 
 Nach der Installation müssen die obigen Einträge mit ''visudo'' per editor aus ''/etc/sudoers'' entfernt werden. Das ist leider nicht so sinnvoll mit einem Script zu machen. Deshalb sollte das aus dem cloop entfernt werden. Bitte hier Datum einfügen ab wann das nicht mehr im cloop ist. Als Ersatz wird dann das ''linuxmuster-client-sudoers''-Paket installiert.
 
-Das Paket soll erweitert werden, Man soll verschiedene Levels auswählen können. Siehe dazu die Datei ''todo' im git Repository auf [github](https///github.com/linuxmuster/linuxmuster-client-sudoers)
+Das Paket soll erweitert werden, Man soll verschiedene Levels auswählen können. Siehe dazu die Datei ''todo' im git Repository auf [github](https://github.com/linuxmuster/linuxmuster-client-sudoers)
